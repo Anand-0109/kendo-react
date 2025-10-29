@@ -1,0 +1,26 @@
+.variant-wrap {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.themed .k-grid-header {
+  background: linear-gradient(90deg, #eef2ff, #fff);
+}
+
+.themed .k-grid {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.edit-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+input {
+  padding: 6px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
